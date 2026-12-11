@@ -3,7 +3,11 @@
 <p align="center"><b><a href="https://marcohost33-maker.github.io/nigin-staedtegenerator/NIGIN_Staedtegenerator_R9_4_4.html">▶ Im Browser spielen</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/marcohost33-maker/nigin-staedtegenerator/releases/download/r9.4.4/NIGIN_Staedtegenerator_R9_4_4.html">⬇ HTML herunterladen</a></b> &nbsp;·&nbsp; Version R9.4.4 · Vorschau</p>
 <p align="center"><sub>Eine Datei · läuft offline · ohne Konto · die Welt sendet keine Daten</sub></p>
 
+<p align="center"><img src="docs/screenshot.png" width="720" alt="Bildschirmfoto aus dem Städtegenerator in der Ansicht Stadt 2.5D: ein Fluss mit Brücke, Strassen, Plätze mit Brunnen, Bäume und farbige Häuser am Ufer. Links die Stadtmissionen mit Baupunkten und Aufträgen, rechts Kennzahlen zum Uferquartier und die Weltübersicht, unten die Werkzeuge Werkstatt, Prüfen, Strasse, Sperren, Brücke, Park und Route."></p>
+
 Der **Städtegenerator** baut eine grosse, synthetische Stadt mit Fluss, Brücken und Strassennetz. Du siehst sie als **2.5D-Stadt**, als **Comic** oder als **Stadtplan**, gestaltest sie in der Hex-Werkstatt weiter und setzt mit der Szenenregie Tageszeit, Wetter und Kamerablick. Dazu kommen Missionen sowie ein Prüflabor für Strassennetz und Fahrspuren. Projekte lassen sich als Datei exportieren und wieder importieren.
+
+*English summary:* The City Generator builds a large synthetic city with a river, bridges and a street network, shown as a 2.5D city, a comic or a city map; you reshape it in the hex workshop, play small missions and set time of day, weather and camera in the scene director. It is a preview: a single HTML file that runs offline, needs no account and sends no data; the texts are in German.
 
 ## So startest du
 
@@ -13,8 +17,32 @@ Der **Städtegenerator** baut eine grosse, synthetische Stadt mit Fluss, Brücke
 
 ## Bedienung
 
-- Ansichten oben wechseln: **Stadt 2.5D · Comic · Stadtplan · Werkstatt · Szenen**
-- **Export / Import** sichert die ganze Stadt als Datei · **⛶** Vollbild
+Ansichten oben wechseln: **Stadt 2.5D · Comic · Stadtplan · Werkstatt · Szenen**. **Export / Import** sichert die ganze Stadt als Datei.
+
+| Aktion | Tastatur | Maus / Touch |
+|---|---|---|
+| Karte verschieben | **W A S D** oder Pfeiltasten | ziehen; Pfeilknöpfe unten |
+| Zoom | **+ / −** | Mausrad; zwei Finger auseinander- oder zusammenziehen; Knöpfe **+ / −** |
+| Ansicht Stadt · Comic · Stadtplan | **G** · **C** · **M** | Knöpfe oben |
+| Werkzeug Brücke · Strasse · Strasse sperren | **B** · **V** · **X** | Werkzeugleiste unten |
+| Route planen | **R** | Knopf *Route* |
+| Zentrum bauen | **T** | – |
+| Animation an/aus | **Leertaste** | Knopf **Ⅱ** |
+| Rückgängig · Wiederholen | **Strg+Z** · **Strg+Y** | – |
+| Hilfe | **?** oder **H** | Knopf **?** |
+| Schliessen | **Esc** (Hilfe, Werkstatt, Szenen, Fenster) | Knopf im Fenster |
+| Vollbild | – | Knopf **⛶** |
+
+Ein Gamepad wird in dieser Fassung noch nicht unterstützt.
+
+## Barrierefreiheit
+
+- **Reduzierte Bewegung:** Meldet das System „Bewegung reduzieren“, schaltet die Oberfläche Animationen und Übergänge ab.
+- **Sichtbarer Fokus:** Knöpfe, Eingabefelder, Links und die Weltübersicht zeigen einen deutlichen Fokusrahmen. Ein Sprunglink *Zur Stadtkarte* steht am Anfang der Seite.
+- **Tastatur in Dialogen:** In Hilfe, Werkstatt, Szenen und weiteren Fenstern bleibt der Tastaturfokus im Fenster, **Esc** schliesst es.
+- **Ohne Ziehgesten:** Verschieben und Zoomen gehen auch über Knöpfe und Tasten.
+- **Pause bei Tab-Wechsel:** Ist der Tab verborgen, zeichnet die Stadt keine neuen Bilder.
+- **Noch nicht:** Tasten umbelegen, Textgrösse einstellen, Gamepad. Zielgrössen der Knöpfe sind auf echten Geräten noch nicht nachgemessen.
 
 ## Was es ist und was (noch) nicht
 
